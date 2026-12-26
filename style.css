@@ -1,0 +1,438 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap');
+
+:root {
+  --navy: #083344;
+  --teal: #087e96;
+  --orange: #f97316;
+  --light: #f1f7fa;
+  --text: #253746;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  color: var(--text);
+}
+
+a {
+  text-decoration: none;
+}
+
+/* NAVBAR */
+header {
+  background: var(--navy);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.navbar {
+  max-width: 1250px;
+  margin: auto;
+  padding: 18px 25px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  color: white;
+  font-size: 24px;
+  font-weight: 800;
+}
+
+.logo span,
+footer span {
+  color: var(--orange);
+}
+
+.nav-menu {
+  display: flex;
+  gap: 24px;
+}
+
+.nav-menu a {
+  color: white;
+  font-size: 13px;
+}
+
+.nav-menu a:hover {
+  color: #ffb477;
+}
+
+.menu-btn {
+  display: none;
+  color: white;
+  background: none;
+  border: 0;
+  font-size: 25px;
+  cursor: pointer;
+}
+
+/* HERO */
+.hero {
+  min-height: 460px;
+  padding: 50px 8%;
+  display: flex;
+  align-items: center;
+  background:
+    linear-gradient(90deg, rgba(8,51,68,.65), rgba(8,51,68,.05)),
+    url("https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=1600&q=85")
+    center/cover;
+}
+
+.hero-content {
+  max-width: 550px;
+  background: rgba(8,51,68,.94);
+  color: white;
+  padding: 35px;
+  border-radius: 14px;
+}
+
+.tagline {
+  color: #ffc18f;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.hero h1 {
+  font-size: 36px;
+  line-height: 1.3;
+  margin: 12px 0;
+}
+
+.hero p {
+  font-size: 14px;
+  margin-bottom: 22px;
+}
+
+.btn {
+  display: inline-block;
+  padding: 12px 22px;
+  border: 0;
+  border-radius: 8px;
+  background: var(--orange);
+  color: white;
+  font-family: inherit;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.btn:hover {
+  background: #dc5e0b;
+}
+
+/* KEUNGGULAN */
+.advantages {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+  padding: 30px 8%;
+  text-align: center;
+}
+
+.advantages h3 {
+  color: var(--navy);
+  font-size: 16px;
+}
+
+.advantages p {
+  color: #71808a;
+  font-size: 12px;
+}
+
+/* SECTION */
+.section {
+  padding: 55px 7%;
+}
+
+.alternate {
+  background: var(--light);
+}
+
+.section-heading {
+  margin-bottom: 25px;
+}
+
+.section-heading h2 {
+  color: var(--navy);
+  font-size: 27px;
+}
+
+.section-heading p {
+  font-size: 13px;
+  color: #71808a;
+}
+
+/* KARTU PRODUK */
+.product-grid {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 17px;
+}
+
+.product-card {
+  background: white;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 4px 15px rgba(0,0,0,.08);
+  transition: .3s;
+  min-width: 0;
+}
+
+.product-card:hover {
+  transform: translateY(-5px);
+}
+
+.product-card img {
+  display: block;
+  width: 100%;
+  height: 145px;
+  object-fit: cover;
+  background: #dceef5;
+}
+
+.product-info {
+  padding: 13px;
+}
+
+.product-info small {
+  color: var(--teal);
+  font-size: 11px;
+  font-weight: 700;
+}
+
+.product-info h3 {
+  color: var(--navy);
+  font-size: 13px;
+  line-height: 1.5;
+  min-height: 40px;
+  margin: 6px 0 12px;
+}
+
+.product-info button {
+  background: var(--orange);
+  color: white;
+  border: none;
+  border-radius: 7px;
+  padding: 9px 15px;
+  font-family: inherit;
+  font-weight: 600;
+  font-size: 12px;
+  cursor: pointer;
+}
+
+.product-info button:hover {
+  background: #dc5e0b;
+}
+
+/* FORM */
+.booking-section {
+  background: var(--navy);
+  padding: 60px 8%;
+  display: grid;
+  grid-template-columns: 1fr 1.2fr;
+  gap: 40px;
+  align-items: center;
+}
+
+.booking-intro {
+  color: white;
+}
+
+.booking-intro h2 {
+  font-size: 30px;
+  margin-bottom: 12px;
+}
+
+.booking-intro p {
+  color: #d3e1e5;
+  font-size: 13px;
+}
+
+.booking-section form {
+  background: white;
+  border-radius: 14px;
+  padding: 25px;
+}
+
+.booking-section form label {
+  display: block;
+  font-size: 12px;
+  font-weight: 600;
+  margin: 10px 0 5px;
+}
+
+.booking-section input,
+.booking-section select,
+.booking-section textarea {
+  width: 100%;
+  padding: 11px;
+  border: 1px solid #dce4e8;
+  border-radius: 7px;
+  font-family: inherit;
+  font-size: 12px;
+}
+
+.booking-section textarea {
+  min-height: 80px;
+  resize: vertical;
+}
+
+.submit-btn {
+  width: 100%;
+  margin-top: 17px;
+}
+
+/* ALUR */
+.steps {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 17px;
+}
+
+.steps div {
+  padding: 20px;
+  border: 1px solid #e0e8ec;
+  border-radius: 12px;
+}
+
+.steps span {
+  display: inline-block;
+  color: var(--orange);
+  background: #fff0e4;
+  padding: 9px;
+  border-radius: 7px;
+  font-weight: 700;
+}
+
+.steps h3 {
+  font-size: 14px;
+  margin: 12px 0 5px;
+}
+
+.steps p {
+  color: #71808a;
+  font-size: 12px;
+}
+
+/* FOOTER */
+footer {
+  background: #062d3b;
+  color: white;
+}
+
+.footer-content {
+  padding: 40px 8%;
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr;
+  gap: 30px;
+}
+
+.footer-content h3 {
+  margin-bottom: 12px;
+}
+
+.footer-content p,
+.footer-content a {
+  display: block;
+  color: #c6d7dc;
+  font-size: 12px;
+  margin-bottom: 8px;
+}
+
+.copyright {
+  border-top: 1px solid #ffffff25;
+  text-align: center;
+  padding: 17px;
+  font-size: 11px;
+  color: #c6d7dc;
+}
+
+/* TABLET */
+@media(max-width: 1000px) {
+  .product-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .booking-section {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* HP */
+@media(max-width: 600px) {
+  .menu-btn {
+    display: block;
+  }
+
+  .nav-menu {
+    display: none;
+    position: absolute;
+    top: 65px;
+    left: 0;
+    width: 100%;
+    padding: 20px;
+    background: var(--navy);
+    flex-direction: column;
+    gap: 18px;
+  }
+
+  .nav-menu.open {
+    display: flex;
+  }
+
+  .hero {
+    min-height: 430px;
+    padding: 25px;
+  }
+
+  .hero-content {
+    padding: 24px;
+  }
+
+  .hero h1 {
+    font-size: 27px;
+  }
+
+  .advantages {
+    grid-template-columns: 1fr;
+  }
+
+  .product-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .section {
+    padding: 40px 20px;
+  }
+
+  .booking-section {
+    padding: 40px 20px;
+  }
+
+  .steps {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .footer-content {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media(max-width: 380px) {
+  .product-grid,
+  .steps {
+    grid-template-columns: 1fr;
+  }
+}
+  
